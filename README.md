@@ -4,15 +4,20 @@ Projeto **"Conversando por Voz Com o ChatGPT Utilizando Whisper (OpenAI) e Pytho
 
 Na presente adaptação foi criado um tradutor de voz **Português-Italiano (PT-IT / IT-PT)** a partir do código-fonte original.
 
-## Sumário
+## Etapas de implementação:
 
 - [1 - Adaptação para funcionamento através de uma API Gratuita do Groq](#1---adaptação-para-funcionamento-através-de-uma-api-gratuita-do-groq)
 - [2 - Alteração do código para criar um tradutor de voz Português-Italiano (PT-IT / IT-PT)](#2---alteração-do-código-para-criar-um-tradutor-de-voz-português-italiano-pt-it--it-pt)
 - [3 - Testes de entrada e saída](#3---testes-de-entrada-e-saída)
 - [4 - Criação de interface para um usuário em HTML](#4---criação-de-interface-para-um-usuário-em-html)
-- [5 - Notebook no Google Colab](#notebook-no-google-colab)
 
 ---
+
+<div align="center">
+  <h2>
+    <a href="https://colab.research.google.com/drive/1zijhFA2J0YIilN1XO2Z3jmhEmnIAzmVC"><strong>💻 Abrir e testar o tradutor no Google Colab</strong></a>
+  </h2>
+</div>
 
 ## 1 - Adaptação para funcionamento através de uma API Gratuita do Groq
 
@@ -139,7 +144,3 @@ display(Audio(response_audio, autoplay=True))
 Ao fim, uma interface HTML onde grava-se áudio por tempo definido pelo usuário:
 
 ![interfaceHTML.png](./interfaceHTML.png)
-
-## Notebook no Google Colab
-
-Por fim, pode acessar o link do notebook: https://colab.research.google.com/drive/1zijhFA2J0YIilN1XO2Z3jmhEmnIAzmVC?usp=sharing
