@@ -2,20 +2,15 @@
 
 Projeto **"Conversando por Voz Com o ChatGPT Utilizando Whisper (OpenAI) e Python"** do **Bootcamp Banco Bradesco - GenAI & Dados**. A proposta do projeto é replicar o código-fonte original fornecido (https://bit.ly/41XfKaM).
 
-Minha adaptação individual é criar um tradutor de voz **Português-Italiano (PT-IT / IT-PT)** a partir do código-fonte original.
+Na presente adaptação foi criado um tradutor de voz **Português-Italiano (PT-IT / IT-PT)** a partir do código-fonte original.
 
 ## Sumário
 
 - [1 - Adaptação para funcionamento através de uma API Gratuita do Groq](#1---adaptação-para-funcionamento-através-de-uma-api-gratuita-do-groq)
 - [2 - Alteração do código para criar um tradutor de voz Português-Italiano (PT-IT / IT-PT)](#2---alteração-do-código-para-criar-um-tradutor-de-voz-português-italiano-pt-it--it-pt)
-  - [A) Detecção automática de idioma com Whisper](#a-whisper-detecta-automaticamente-se-você-falou-em-pt-ou-it-sem-travar-languagept)
-  - [B) Tradução bidirecional com Groq](#b-groq-decide-a-saída-oposta-pt--it-ou-it--pt-e-traduz-apenas-o-texto)
-  - [C) Síntese de voz com gTTS](#c-gtts-fala-a-tradução-no-idioma-de-saída-target_lang)
 - [3 - Testes de entrada e saída](#3---testes-de-entrada-e-saída)
-  - [A) Português-Italiano](#a-português-italiano)
-  - [B) Italiano-Português](#b-italiano-português)
 - [4 - Criação de interface para um usuário em HTML](#4---criação-de-interface-para-um-usuário-em-html)
-- [Notebook no Google Colab](#notebook-no-google-colab)
+- [5 - Notebook no Google Colab](#notebook-no-google-colab)
 
 ---
 
