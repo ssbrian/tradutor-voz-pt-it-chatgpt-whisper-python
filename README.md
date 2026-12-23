@@ -14,10 +14,15 @@ Na presente adaptação foi criado um tradutor de voz **Português-Italiano (PT-
 ---
 
 <div align="center">
-  <h2>
-    <a href="https://colab.research.google.com/drive/1zijhFA2J0YIilN1XO2Z3jmhEmnIAzmVC"><strong>💻 Abrir e testar o tradutor no Google Colab</strong></a>
-  </h2>
+  <h4>
+    <a href="https://colab.research.google.com/drive/1zijhFA2J0YIilN1XO2Z3jmhEmnIAzmVC?usp=sharing"><strong>💻 Abrir e testar o tradutor no Google Colab</strong></a> (link externo do Colab)
+  </h4>
+  <h4>
+    <a href="./Assistente_de_Voz_Multi_Idiomas_Com_Whisper_e_ChatGPT.ipynb"><strong>📄 Arquivo do tradutor no repositório GitHub</strong></a> (arquivo no GitHub)
+  </h4>
 </div>
+
+---
 
 ## 1 - Adaptação para funcionamento através de uma API Gratuita do Groq
 
