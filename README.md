@@ -1,6 +1,6 @@
 # Tradutor de Voz Português-Italiano (PT-IT / IT-PT)
 
-Projeto **"Conversando por Voz Com o ChatGPT Utilizando Whisper (OpenAI) e Python"** do **Bootcamp Banco Bradesco - GenAI & Dados**. A proposta do projeto é replicar o código-fonte original fornecido (https://bit.ly/41XfKaM).
+Projeto **"Conversando por Voz Com o ChatGPT Utilizando Whisper (OpenAI) e Python"** do **Bootcamp do Banco Bradesco - GenAI & Dados** da [DIO](https://dio.me). A proposta do projeto é replicar o código-fonte original fornecido (https://bit.ly/41XfKaM).
 
 Na presente adaptação foi criado um tradutor de voz **Português-Italiano (PT-IT / IT-PT)** a partir do código-fonte original.
 
